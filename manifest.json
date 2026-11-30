@@ -302,7 +302,7 @@
             }
         },
         "repo_info": {
-            "downloads": 15394,
+            "downloads": 15403,
             "last_updated": "2026-11-11T06:36:31.889309Z",
             "date_registered": "2025-03-27T21:00:19.768813Z"
         }
@@ -472,7 +472,7 @@
             }
         },
         "repo_info": {
-            "downloads": 709,
+            "downloads": 723,
             "last_updated": "2026-10-02T21:20:52.428424Z",
             "date_registered": "2026-10-01T19:30:24.583076Z"
         }
@@ -958,7 +958,7 @@
             }
         },
         "repo_info": {
-            "downloads": 47086,
+            "downloads": 47115,
             "last_updated": "2026-02-10T22:39:44.945961Z",
             "date_registered": "2023-05-28T18:03:17.343281Z"
         }
@@ -1088,7 +1088,7 @@
             }
         },
         "repo_info": {
-            "downloads": 96303,
+            "downloads": 96314,
             "last_updated": "2023-05-02T10:58:42.102603Z",
             "date_registered": "2022-09-19T20:24:45.273155Z"
         }
@@ -1257,7 +1257,7 @@
             }
         },
         "repo_info": {
-            "downloads": 1824,
+            "downloads": 1848,
             "last_updated": "2026-11-25T14:48:39.133655Z",
             "date_registered": "2026-10-01T14:45:12.638615Z"
         }
@@ -1543,7 +1543,7 @@
             }
         },
         "repo_info": {
-            "downloads": 158653,
+            "downloads": 158672,
             "last_updated": "2025-02-12T04:32:06.301572Z",
             "date_registered": "2022-09-07T07:17:20.147217Z"
         }
@@ -1978,7 +1978,7 @@
             }
         },
         "repo_info": {
-            "downloads": 19676,
+            "downloads": 19708,
             "last_updated": "2025-12-18T15:25:02.403031Z",
             "date_registered": "2025-03-27T12:48:44.862676Z"
         }
@@ -2108,7 +2108,7 @@
             }
         },
         "repo_info": {
-            "downloads": 88544,
+            "downloads": 88555,
             "last_updated": "2023-05-02T10:57:42.905818Z",
             "date_registered": "2022-09-20T18:15:02.068256Z"
         }
@@ -2239,7 +2239,7 @@
             }
         },
         "repo_info": {
-            "downloads": 12157,
+            "downloads": 12166,
             "last_updated": "2023-05-02T11:19:18.145903Z",
             "date_registered": "2022-10-12T18:15:01.290841Z"
         }
@@ -2474,7 +2474,7 @@
             }
         },
         "repo_info": {
-            "downloads": 11527,
+            "downloads": 11543,
             "last_updated": "2025-06-10T17:33:30.945249Z",
             "date_registered": "2025-03-06T16:25:46.94933Z"
         }
@@ -2604,7 +2604,7 @@
             }
         },
         "repo_info": {
-            "downloads": 93287,
+            "downloads": 93298,
             "last_updated": "2023-05-02T10:58:10.407395Z",
             "date_registered": "2022-09-19T20:25:33.201236Z"
         }
@@ -2740,7 +2740,7 @@
             }
         },
         "repo_info": {
-            "downloads": 91049,
+            "downloads": 91060,
             "last_updated": "2023-05-02T10:59:21.807562Z",
             "date_registered": "2022-09-19T20:13:46.735725Z"
         }
@@ -2815,7 +2815,7 @@
             }
         },
         "repo_info": {
-            "downloads": 970,
+            "downloads": 973,
             "last_updated": "2025-06-13T02:53:50.603427Z",
             "date_registered": "2025-06-13T02:53:50.53734Z"
         }
@@ -3127,7 +3127,7 @@
             }
         },
         "repo_info": {
-            "downloads": 8046,
+            "downloads": 8064,
             "last_updated": "2025-10-06T16:30:12.858404Z",
             "date_registered": "2025-06-05T16:32:39.297165Z"
         }
@@ -3598,7 +3598,7 @@
             }
         },
         "repo_info": {
-            "downloads": 75253,
+            "downloads": 75273,
             "last_updated": "2025-05-19T20:37:10.685576Z",
             "date_registered": "2022-06-08T02:20:40.875088Z"
         }
@@ -3828,7 +3828,7 @@
             }
         },
         "repo_info": {
-            "downloads": 58263,
+            "downloads": 58276,
             "last_updated": "2026-01-29T19:40:05.327436Z",
             "date_registered": "2022-09-07T02:56:18.778263Z"
         }
@@ -4025,67 +4025,6 @@
                     }
                 }
             },
-            "v1.0.0": {
-                "identifier": "f7449486-ec50-5b8d-b582-a80f342e296c",
-                "type": "example",
-                "website": null,
-                "images": [
-                    {
-                        "expanded_size": 100026516,
-                        "platform": {
-                            "architecture": "amd64",
-                            "variant": null,
-                            "os": "linux"
-                        },
-                        "digest": "sha256:09a49126a1f5572165aa4010e171fd1be4a13cd4c804c78f9276d2717a271c80"
-                    },
-                    {
-                        "expanded_size": 94070433,
-                        "platform": {
-                            "architecture": "arm64",
-                            "variant": null,
-                            "os": "linux"
-                        },
-                        "digest": "sha256:35fae2fcf97b0f00322ec81d9e73d4d9621aecf3541465dfa378b76b5414fc9d"
-                    },
-                    {
-                        "expanded_size": 87950576,
-                        "platform": {
-                            "architecture": "arm",
-                            "variant": "v7",
-                            "os": "linux"
-                        },
-                        "digest": "sha256:5fb4fbd32e76af6d853b972e4ea682e226147b7f4247f9f60c80860a8d963666"
-                    }
-                ],
-                "authors": [
-                    {
-                        "name": "$AUTHOR",
-                        "email": "$AUTHOR_EMAIL"
-                    }
-                ],
-                "filter_tags": [],
-                "extra_links": {
-                    "source": "https://github.com/$OWNER/$REPO"
-                },
-                "tag": "v1.0.0",
-                "docs": null,
-                "readme": "No README available",
-                "support": null,
-                "requirements": "core >= 1.1",
-                "company": {
-                    "about": "",
-                    "name": "$MAINTAINER",
-                    "email": "$MAINTAINER_EMAIL"
-                },
-                "permissions": {
-                    "NetworkMode": "host",
-                    "HostConfig": {
-                        "Privileged": true,
-                        "NetworkMode": "host"
-                    }
-                }
-            },
             "1.0.0": {
                 "identifier": "ccd0b581-f1c8-567d-be09-86de4cd774fc",
                 "type": "example",
@@ -4130,6 +4069,67 @@
                     "source": "https://github.com/$OWNER/$REPO"
                 },
                 "tag": "1.0.0",
+                "docs": null,
+                "readme": "No README available",
+                "support": null,
+                "requirements": "core >= 1.1",
+                "company": {
+                    "about": "",
+                    "name": "$MAINTAINER",
+                    "email": "$MAINTAINER_EMAIL"
+                },
+                "permissions": {
+                    "NetworkMode": "host",
+                    "HostConfig": {
+                        "Privileged": true,
+                        "NetworkMode": "host"
+                    }
+                }
+            },
+            "v1.0.0": {
+                "identifier": "f7449486-ec50-5b8d-b582-a80f342e296c",
+                "type": "example",
+                "website": null,
+                "images": [
+                    {
+                        "expanded_size": 100026516,
+                        "platform": {
+                            "architecture": "amd64",
+                            "variant": null,
+                            "os": "linux"
+                        },
+                        "digest": "sha256:09a49126a1f5572165aa4010e171fd1be4a13cd4c804c78f9276d2717a271c80"
+                    },
+                    {
+                        "expanded_size": 94070433,
+                        "platform": {
+                            "architecture": "arm64",
+                            "variant": null,
+                            "os": "linux"
+                        },
+                        "digest": "sha256:35fae2fcf97b0f00322ec81d9e73d4d9621aecf3541465dfa378b76b5414fc9d"
+                    },
+                    {
+                        "expanded_size": 87950576,
+                        "platform": {
+                            "architecture": "arm",
+                            "variant": "v7",
+                            "os": "linux"
+                        },
+                        "digest": "sha256:5fb4fbd32e76af6d853b972e4ea682e226147b7f4247f9f60c80860a8d963666"
+                    }
+                ],
+                "authors": [
+                    {
+                        "name": "$AUTHOR",
+                        "email": "$AUTHOR_EMAIL"
+                    }
+                ],
+                "filter_tags": [],
+                "extra_links": {
+                    "source": "https://github.com/$OWNER/$REPO"
+                },
+                "tag": "v1.0.0",
                 "docs": null,
                 "readme": "No README available",
                 "support": null,
@@ -4210,7 +4210,7 @@
             }
         },
         "repo_info": {
-            "downloads": 34786,
+            "downloads": 34808,
             "last_updated": "2025-10-15T19:07:10.2706Z",
             "date_registered": "2024-05-23T03:16:55.205832Z"
         }
@@ -4574,7 +4574,7 @@
             }
         },
         "repo_info": {
-            "downloads": 32820,
+            "downloads": 32846,
             "last_updated": "2025-05-14T20:51:07.385773Z",
             "date_registered": "2024-05-05T23:27:05.667297Z"
         }
@@ -4740,7 +4740,7 @@
             }
         },
         "repo_info": {
-            "downloads": 15109,
+            "downloads": 15120,
             "last_updated": "2025-02-12T16:03:19.432988Z",
             "date_registered": "2024-04-02T12:56:46.518809Z"
         }
@@ -4815,7 +4815,7 @@
             }
         },
         "repo_info": {
-            "downloads": 1972,
+            "downloads": 1974,
             "last_updated": "2025-07-10T10:12:35.559561Z",
             "date_registered": "2025-06-09T11:02:45.219651Z"
         }
@@ -4892,7 +4892,7 @@
             }
         },
         "repo_info": {
-            "downloads": 1839,
+            "downloads": 1840,
             "last_updated": "2025-07-15T10:40:44.978177Z",
             "date_registered": "2025-06-30T11:16:48.313135Z"
         }
@@ -5142,7 +5142,7 @@
             }
         },
         "repo_info": {
-            "downloads": 4751,
+            "downloads": 4761,
             "last_updated": "2025-10-01T05:57:10.274174Z",
             "date_registered": "2025-05-10T01:56:01.193452Z"
         }
@@ -6724,7 +6724,7 @@
             }
         },
         "repo_info": {
-            "downloads": 181736,
+            "downloads": 181811,
             "last_updated": "2026-11-05T22:48:00.457347Z",
             "date_registered": "2023-02-09T18:16:56.606258Z"
         }
@@ -7082,7 +7082,7 @@
             }
         },
         "repo_info": {
-            "downloads": 52681,
+            "downloads": 52694,
             "last_updated": "2023-05-17T18:58:43.418901Z",
             "date_registered": "2023-01-17T21:41:45.289578Z"
         }
@@ -7162,7 +7162,7 @@
             }
         },
         "repo_info": {
-            "downloads": 233,
+            "downloads": 234,
             "last_updated": "2026-11-05T18:15:07.774281Z",
             "date_registered": "2026-11-05T18:13:34.557913Z"
         }
@@ -8621,7 +8621,7 @@
             }
         },
         "repo_info": {
-            "downloads": 108053,
+            "downloads": 108100,
             "last_updated": "2026-11-27T09:08:31.939041Z",
             "date_registered": "2023-03-23T10:28:07.423732Z"
         }
@@ -9055,7 +9055,7 @@
             }
         },
         "repo_info": {
-            "downloads": 6311,
+            "downloads": 6325,
             "last_updated": "2026-09-30T17:35:34.342171Z",
             "date_registered": "2026-04-21T05:42:59.559841Z"
         }
@@ -9239,7 +9239,7 @@
             }
         },
         "repo_info": {
-            "downloads": 532,
+            "downloads": 535,
             "last_updated": "2026-11-20T02:02:27.56347Z",
             "date_registered": "2025-03-22T02:12:50.47475Z"
         }
@@ -9339,7 +9339,7 @@
             }
         },
         "repo_info": {
-            "downloads": 1793,
+            "downloads": 1794,
             "last_updated": "2026-05-23T22:11:28.77981Z",
             "date_registered": "2026-05-01T00:37:28.632276Z"
         }
@@ -9720,7 +9720,7 @@
             }
         },
         "repo_info": {
-            "downloads": 3974,
+            "downloads": 3983,
             "last_updated": "2026-05-09T02:34:52.365761Z",
             "date_registered": "2026-05-03T17:08:01.170819Z"
         }
@@ -9888,7 +9888,7 @@
             }
         },
         "repo_info": {
-            "downloads": 574,
+            "downloads": 586,
             "last_updated": "2026-11-13T07:05:03.819564Z",
             "date_registered": "2026-10-28T22:53:44.327634Z"
         }
@@ -10349,7 +10349,7 @@
             }
         },
         "repo_info": {
-            "downloads": 28867,
+            "downloads": 28878,
             "last_updated": "2026-11-19T02:51:57.128437Z",
             "date_registered": "2023-10-04T23:07:17.135228Z"
         }
@@ -10527,7 +10527,7 @@
             }
         },
         "repo_info": {
-            "downloads": 2811,
+            "downloads": 2814,
             "last_updated": "2026-06-18T00:07:09.416225Z",
             "date_registered": "2026-03-19T23:17:28.363758Z"
         }
@@ -10600,7 +10600,7 @@
             }
         },
         "repo_info": {
-            "downloads": 4784,
+            "downloads": 4785,
             "last_updated": "2023-09-01T21:07:26.318216Z",
             "date_registered": "2023-09-01T20:11:40.559943Z"
         }
@@ -10916,7 +10916,7 @@
             }
         },
         "repo_info": {
-            "downloads": 32765,
+            "downloads": 32777,
             "last_updated": "2024-07-29T21:22:46.380269Z",
             "date_registered": "2023-08-29T20:22:57.798237Z"
         }
@@ -12228,7 +12228,7 @@
             }
         },
         "repo_info": {
-            "downloads": 237913,
+            "downloads": 238054,
             "last_updated": "2026-11-28T02:38:19.481269Z",
             "date_registered": "2023-01-30T01:40:41.340441Z"
         }
@@ -12412,7 +12412,7 @@
             }
         },
         "repo_info": {
-            "downloads": 18319,
+            "downloads": 18328,
             "last_updated": "2024-11-02T19:51:27.122486Z",
             "date_registered": "2023-09-20T20:30:01.66808Z"
         }
@@ -12501,7 +12501,7 @@
             }
         },
         "repo_info": {
-            "downloads": 2526,
+            "downloads": 2533,
             "last_updated": "2025-02-07T19:07:24.353007Z",
             "date_registered": "2025-02-06T15:30:31.14782Z"
         }
@@ -14214,7 +14214,7 @@
             }
         },
         "repo_info": {
-            "downloads": 35775,
+            "downloads": 35930,
             "last_updated": "2026-11-27T14:20:05.424575Z",
             "date_registered": "2025-01-27T19:05:48.437826Z"
         }
@@ -14291,7 +14291,7 @@
             }
         },
         "repo_info": {
-            "downloads": 1205,
+            "downloads": 1206,
             "last_updated": "2025-06-18T16:58:38.273351Z",
             "date_registered": "2025-06-18T15:58:12.81427Z"
         }
@@ -15223,7 +15223,7 @@
             }
         },
         "repo_info": {
-            "downloads": 7647,
+            "downloads": 7675,
             "last_updated": "2026-11-26T14:04:33.300525Z",
             "date_registered": "2026-08-10T23:39:28.481455Z"
         }
@@ -15342,7 +15342,7 @@
             }
         },
         "repo_info": {
-            "downloads": 12802,
+            "downloads": 12809,
             "last_updated": "2025-03-21T12:52:28.85139Z",
             "date_registered": "2023-09-13T06:14:36.827307Z"
         }
@@ -15406,7 +15406,7 @@
             }
         },
         "repo_info": {
-            "downloads": 5112,
+            "downloads": 5113,
             "last_updated": "2023-11-07T01:34:15.374584Z",
             "date_registered": "2023-11-05T01:19:48.269227Z"
         }
@@ -16241,7 +16241,7 @@
             }
         },
         "repo_info": {
-            "downloads": 291688,
+            "downloads": 291715,
             "last_updated": "2026-09-30T15:38:32.458882Z",
             "date_registered": "2022-06-01T23:43:43.19026Z"
         }
@@ -16831,7 +16831,7 @@
             }
         },
         "repo_info": {
-            "downloads": 18928,
+            "downloads": 18941,
             "last_updated": "2026-04-13T19:24:51.71125Z",
             "date_registered": "2024-12-10T16:34:37.516719Z"
         }
@@ -17487,7 +17487,7 @@
             }
         },
         "repo_info": {
-            "downloads": 78620,
+            "downloads": 78641,
             "last_updated": "2023-09-06T01:24:53.238154Z",
             "date_registered": "2023-07-06T13:38:30.979513Z"
         }
@@ -19338,7 +19338,7 @@
             }
         },
         "repo_info": {
-            "downloads": 23753,
+            "downloads": 23804,
             "last_updated": "2026-04-11T03:13:17.09333Z",
             "date_registered": "2026-02-12T13:43:54.707847Z"
         }
@@ -19552,7 +19552,7 @@
             }
         },
         "repo_info": {
-            "downloads": 14958,
+            "downloads": 14965,
             "last_updated": "2026-11-03T22:53:11.335861Z",
             "date_registered": "2024-10-28T21:23:12.958451Z"
         }
@@ -19793,7 +19793,7 @@
             }
         },
         "repo_info": {
-            "downloads": 10386,
+            "downloads": 10395,
             "last_updated": "2025-07-02T21:21:55.372997Z",
             "date_registered": "2025-05-15T18:03:05.507931Z"
         }
@@ -20024,7 +20024,7 @@
             }
         },
         "repo_info": {
-            "downloads": 15160,
+            "downloads": 15166,
             "last_updated": "2024-08-14T23:11:15.514761Z",
             "date_registered": "2024-08-07T21:20:39.693471Z"
         }
@@ -20316,7 +20316,7 @@
             }
         },
         "repo_info": {
-            "downloads": 3948,
+            "downloads": 3959,
             "last_updated": "2026-02-14T11:38:51.179098Z",
             "date_registered": "2026-02-13T23:36:10.488489Z"
         }
@@ -20496,7 +20496,7 @@
             }
         },
         "repo_info": {
-            "downloads": 1002,
+            "downloads": 1005,
             "last_updated": "2026-07-31T14:10:32.245795Z",
             "date_registered": "2026-07-29T04:48:40.816934Z"
         }
@@ -20580,7 +20580,7 @@
             }
         },
         "repo_info": {
-            "downloads": 187,
+            "downloads": 188,
             "last_updated": "2026-10-24T14:46:15.509222Z",
             "date_registered": "2026-10-24T14:46:12.147536Z"
         }
@@ -22044,7 +22044,7 @@
             }
         },
         "repo_info": {
-            "downloads": 3010,
+            "downloads": 3051,
             "last_updated": "2026-11-13T16:39:55.318227Z",
             "date_registered": "2026-11-11T20:09:43.045489Z"
         }
@@ -22191,7 +22191,7 @@
             }
         },
         "repo_info": {
-            "downloads": 2457,
+            "downloads": 2461,
             "last_updated": "2026-01-30T21:25:13.839149Z",
             "date_registered": "2026-01-30T20:31:13.810756Z"
         }
@@ -22510,7 +22510,7 @@
             }
         },
         "repo_info": {
-            "downloads": 12225,
+            "downloads": 12237,
             "last_updated": "2025-08-04T20:31:51.594462Z",
             "date_registered": "2024-11-10T22:07:32.150637Z"
         }
@@ -22740,7 +22740,7 @@
             }
         },
         "repo_info": {
-            "downloads": 9865,
+            "downloads": 9870,
             "last_updated": "2026-01-12T19:56:58.274732Z",
             "date_registered": "2024-07-10T16:09:03.945501Z"
         }
@@ -24638,7 +24638,7 @@
             }
         },
         "repo_info": {
-            "downloads": 92345,
+            "downloads": 92379,
             "last_updated": "2026-10-22T10:31:34.467382Z",
             "date_registered": "2023-05-02T08:49:43.621656Z"
         }
@@ -24867,7 +24867,7 @@
             }
         },
         "repo_info": {
-            "downloads": 3785,
+            "downloads": 3790,
             "last_updated": "2026-05-05T13:55:31.828605Z",
             "date_registered": "2025-05-20T15:43:22.289812Z"
         }
@@ -25357,7 +25357,7 @@
             }
         },
         "repo_info": {
-            "downloads": 4051,
+            "downloads": 4066,
             "last_updated": "2026-10-05T12:55:18.774255Z",
             "date_registered": "2026-08-11T18:32:15.403879Z"
         }
@@ -25603,7 +25603,7 @@
             }
         },
         "repo_info": {
-            "downloads": 22838,
+            "downloads": 22845,
             "last_updated": "2024-10-16T08:28:28.588962Z",
             "date_registered": "2023-04-18T13:14:56.444696Z"
         }
@@ -25674,7 +25674,7 @@
             }
         },
         "repo_info": {
-            "downloads": 9518,
+            "downloads": 9520,
             "last_updated": "2025-04-10T13:01:02.286385Z",
             "date_registered": "2025-03-27T14:05:41.061437Z"
         }
@@ -26640,7 +26640,7 @@
             }
         },
         "repo_info": {
-            "downloads": 43848,
+            "downloads": 43871,
             "last_updated": "2026-04-27T12:41:26.068661Z",
             "date_registered": "2024-09-16T13:23:53.464854Z"
         }
@@ -27021,7 +27021,7 @@
             }
         },
         "repo_info": {
-            "downloads": 24045,
+            "downloads": 24054,
             "last_updated": "2026-10-16T22:47:18.330158Z",
             "date_registered": "2023-09-06T15:06:24.58823Z"
         }
@@ -27035,6 +27035,80 @@
         "extension_logo": "https://docs.bluerobotics.com/BlueOS-Extensions-Repository/repos/clydemcqueen/surftrak_fixit/extension_logo.png",
         "company_logo": "https://docs.bluerobotics.com/BlueOS-Extensions-Repository/repos/clydemcqueen/company_logo.png",
         "versions": {
+            "v1.1.0": {
+                "identifier": "2e403409-bebd-5f9c-8fa9-3a6053146e38",
+                "type": "tool",
+                "website": "https://github.com/clydemcqueen/surftrak_fixit",
+                "images": [
+                    {
+                        "expanded_size": 58054281,
+                        "platform": {
+                            "architecture": "amd64",
+                            "variant": null,
+                            "os": "linux"
+                        },
+                        "digest": "sha256:1803e77c7ae78ee3db8dddd3a11353244228fe6b8c9620d29f6eb6418ff0b98e"
+                    },
+                    {
+                        "expanded_size": 57436723,
+                        "platform": {
+                            "architecture": "arm64",
+                            "variant": null,
+                            "os": "linux"
+                        },
+                        "digest": "sha256:c10fdb217ed1f6d24f599fdec2fc9a31ad6bafcf4b35ffdbef4e5243b4414676"
+                    },
+                    {
+                        "expanded_size": 51589526,
+                        "platform": {
+                            "architecture": "arm",
+                            "variant": "v7",
+                            "os": "linux"
+                        },
+                        "digest": "sha256:1614c4e31b9e9056c08a7cefecb9f94bee816fcc75dd80930941628c289b6cbe"
+                    }
+                ],
+                "authors": [
+                    {
+                        "name": "Clyde McQueen",
+                        "email": "clyde@mcqueen.net"
+                    }
+                ],
+                "filter_tags": [
+                    "surftrak"
+                ],
+                "extra_links": {},
+                "tag": "v1.1.0",
+                "docs": null,
+                "readme": "<h1>Surftrak Fixit</h1>\n<p><em>Surftrak</em> is a new flight mode in <a href=\"https://www.ardusub.com/\">ArduSub 4.5</a>.</p>\n<p><em>Surftrak Fixit</em> is a <a href=\"https://docs.bluerobotics.com/ardusub-zola/software/onboard/BlueOS-1.1/overview/\">BlueOS</a> extension that can diagnose and fix Surftrak problems.</p>\n<h2>Install</h2>\n<ul>\n<li>Select <em>Extensions</em> in the sidebar</li>\n<li>Click on <em>Surftrak Fixit</em></li>\n<li>Click <em>Install</em></li>\n</ul>\n<h2>Releases</h2>\n<h3>v1.1.0</h3>\n<ul>\n<li>Image is 5X smaller</li>\n<li>Tests pass</li>\n</ul>\n<h3>v1.1.0-beta.1</h3>\n<ul>\n<li>Bug fix: prb_bad_max should update RNGFND1_MAX_CM, not RNGFND1_ORIENT</li>\n<li>Support ArduSub 4.7</li>\n</ul>\n<h3>v1.0.0-beta.2</h3>\n<ul>\n<li>Display DISTANCE_SENSOR messages from well-known sources</li>\n<li>Check for bad RNGFND1_TYPE</li>\n<li>Add FIX IT buttons for some problems</li>\n<li>UI improvements, works in dark mode</li>\n</ul>\n<h3>v1.0.0-beta.1</h3>\n<ul>\n<li>First version</li>\n</ul>\n<h2>Developer Notes</h2>\n<h3>Install a custom version</h3>\n<ul>\n<li>Select <em>Extensions</em> in the sidebar, then the <em>Installed</em> tab</li>\n<li>Click on the + icon in the lower right</li>\n<li>Enter the following information, modifying as necessary</li>\n<li>Click <em>Create</em></li>\n</ul>\n<p><em>Extension Identifier</em>\n~~~\nclydemcqueen.surftrak_fixit\n~~~</p>\n<p><em>Extension Name</em>\n~~~\nsurftrak_fixit\n~~~</p>\n<p><em>Docker image</em>\n~~~\nclydemcqueen/surftrak_fixit\n~~~</p>\n<p><em>Docker tag</em>\n~~~\nv1.0.0-beta.2\n~~~</p>\n<p><em>Custom settings</em>\n~~~\n{\n  \"ExposedPorts\": {\n    \"8080/tcp\": {}\n  },\n  \"HostConfig\": {\n    \"ExtraHosts\": [\"host.docker.internal:host-gateway\"],\n    \"PortBindings\": {\n      \"8080/tcp\": [\n        {\n          \"HostPort\": \"\"\n        }\n      ]\n    }\n  },\n  \"Env\": [\"MAVLINK2REST_URL=http://host.docker.internal/mavlink2rest/v1\"]\n}\n~~~</p>\n<h3>Testing and deployment</h3>\n<ul>\n<li>See <a href=\"testing.md\">testing.md</a> for local testing instructions with ArduSub SITL and mavlink2rest.</li>\n<li>See <a href=\"deploy.md\">deploy.md</a> for multi-architecture building, testing on Raspberry Pi, and BlueOS registry deployment instructions.</li>\n</ul>",
+                "support": "https://github.com/clydemcqueen/surftrak_fixit/issues",
+                "requirements": "core >= 1.1",
+                "company": {
+                    "about": "",
+                    "name": "Discovery Bay",
+                    "email": "clyde@mcqueen.net"
+                },
+                "permissions": {
+                    "ExposedPorts": {
+                        "8080/tcp": {}
+                    },
+                    "HostConfig": {
+                        "ExtraHosts": [
+                            "host.docker.internal:host-gateway"
+                        ],
+                        "PortBindings": {
+                            "8080/tcp": [
+                                {
+                                    "HostPort": ""
+                                }
+                            ]
+                        }
+                    },
+                    "Env": [
+                        "MAVLINK2REST_URL=http://host.docker.internal/mavlink2rest/v1"
+                    ]
+                }
+            },
             "v1.1.0-beta.1-dev": {
                 "identifier": "b1f1b362-c266-51e8-8105-dc9616f0781d",
                 "type": "tool",
@@ -27315,8 +27389,8 @@
             }
         },
         "repo_info": {
-            "downloads": 10662,
-            "last_updated": "2026-08-31T21:56:31.290058Z",
+            "downloads": 10980,
+            "last_updated": "2026-11-29T19:39:38.302674Z",
             "date_registered": "2024-06-08T17:31:16.936347Z"
         }
     }
