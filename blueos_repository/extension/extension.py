@@ -1,4 +1,5 @@
 import asyncio
+import dataclasses
 import uuid
 from typing import Dict, List, Optional
 
@@ -61,7 +62,25 @@ class Extension:
             Dict[str, ExtensionVersion]: Sorted versions.
         """
 
-        return dict(sorted(self.versions.items(), key=lambda item: valid_semver(item[0]), reverse=True))  # type: ignore
+        semver_versions = {tag: version for tag, version in self.versions.items() if valid_semver(tag)}
+        return dict(sorted(semver_versions.items(), key=lambda item: valid_semver(item[0]), reverse=True))  # type: ignore
+
+    @property
+    def unstable_versions(self) -> Dict[str, ExtensionVersion]:
+        """
+        Returns the versions whose tags are not semver (e.g. "latest", "main"), kept out of `versions` so
+        BlueOS only offers them when the user asks for unstable versions. Their readme is dropped since it
+        is ~97% of the manifest size and every BlueOS downloads the manifest.
+
+        Returns:
+            Dict[str, ExtensionVersion]: Non-semver versions.
+        """
+
+        return {
+            tag: dataclasses.replace(version, readme=None)
+            for tag, version in self.versions.items()
+            if not valid_semver(tag)
+        }
 
     @staticmethod
     async def fetch_readme(url: str) -> str:
@@ -211,9 +230,6 @@ class Extension:
 
         tag_name = tag.name
         try:
-            if not valid_semver(tag_name):
-                raise ValueError(f"Invalid version naming: {tag_name}")
-
             manifest = await self.registry.get_manifest(tag_name)
 
             # Extract the digest of the embedded image and blob from it
