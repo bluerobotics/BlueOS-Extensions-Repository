@@ -27,9 +27,11 @@ class RepositoryEntry(ExtensionMetadata):
 
     Attributes:
         versions (Dict[str, Version]): Available extension versions.
+        unstable_versions (Dict[str, Version]): Versions with non-semver tags.
     """
 
     versions: Dict[str, ExtensionVersion] = dataclasses.field(default_factory=dict)
+    unstable_versions: Dict[str, ExtensionVersion] = dataclasses.field(default_factory=dict)
     repo_info: Optional[RepoInfo] = None
 
 
@@ -135,6 +137,7 @@ class Consolidator:
             RepositoryEntry(
                 **dataclasses.asdict(ext.metadata),
                 versions=ext.sorted_versions,
+                unstable_versions=ext.unstable_versions,
                 repo_info=ext.repo_info,
             )
             for ext in extensions
