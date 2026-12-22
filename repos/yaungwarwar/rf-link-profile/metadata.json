@@ -1,0 +1,6 @@
+{
+    "name": "RF Link Profile",
+    "website": "https://github.com/yaungwarwar/droneschool/tree/22nd_Chan-Myae/workshop/22nd/Chan-Myae/rf-link-profile-v1/rf-link-profile",
+    "docker": "yaungwarwar/blueos-rf-link-profile",
+    "description": "Live telemetry, RC and Wi-Fi signal, with predicted range and coverage on a map. Also predicts video (VTx) and Wi-Fi HaLow links."
+}
