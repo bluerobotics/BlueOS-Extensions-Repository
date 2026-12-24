@@ -1,0 +1,6 @@
+{
+    "name": "Tether Planner",
+    "website": "https://www.fiberopticlinks.com/tools/",
+    "docker": "optyron/blueos-tether-planner",
+    "description": "Plan a dive on a tether without internet: cable drag in current, battery there and back, fiber length, transceivers and link faults."
+}
